@@ -20,8 +20,8 @@ const PRODUCTS = [
   ],
   "fabric": "Nylon 78% / Elastane 22%",
   "images": {
-   "front": "images/sports-bras/sb-01-front.jpg",
-   "back": "images/sports-bras/sb-01-back.jpg"
+  "front": "sports-bras/sb-01-front.jpg",
+"back": "sports-bras/sb-01-back.jpg"
   }
  },
  {
